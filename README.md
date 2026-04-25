@@ -41,16 +41,6 @@ Open `index.html` directly in your browser, or serve the folder with any local s
 
 Keep the same filenames so the site can pick them up without changing any paths.
 
-## GitHub Pages
-
-If you want to publish the site with GitHub Pages:
-
-1. Push this project to your GitHub repository.
-2. Go to repository `Settings`.
-3. Open `Pages`.
-4. Set the source to the main branch and the root folder.
-5. Save and wait for GitHub Pages to build the site.
-
 ## Notes
 
 The project is designed to stay simple and portable, so it can be maintained easily and deployed without a build step.
